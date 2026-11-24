@@ -1,0 +1,616 @@
+{
+  "completedDecks": 2147,
+  "sparks": 88867275,
+  "plantDecks": 1095,
+  "zombieDecks": 1052,
+  "graphs": {
+    "heroes": {
+      "plants": {
+        "type": "bar",
+        "data": {
+          "labels": [
+            "Green Shadow",
+            "Grass Knuckles",
+            "Chompzilla",
+            "Solar Flare",
+            "Wall-Knight",
+            "Nightcap",
+            "Captain Combustible",
+            "Spudow",
+            "Rose",
+            "Citron",
+            "Beta-Carrotina"
+          ],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [160, 138, 126, 104, 103, 93, 92, 84, 78, 72, 45],
+              "backgroundColor": "#6366f1",
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "indexAxis": "y",
+          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      },
+      "zombies": {
+        "type": "bar",
+        "data": {
+          "labels": [
+            "Impfinity",
+            "Rustbolt",
+            "The Smash",
+            "Z-Mech",
+            "Neptuna",
+            "Immorticia",
+            "Professor Brainstorm",
+            "Electric Boogaloo",
+            "Super Brainz",
+            "Brain Freeze",
+            "Huge-Gigantacus"
+          ],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [130, 121, 117, 104, 100, 96, 93, 88, 82, 74, 47],
+              "backgroundColor": "#6366f1",
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "indexAxis": "y",
+          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      },
+      "all": {
+        "type": "bar",
+        "data": {
+          "labels": [
+            "Green Shadow",
+            "Grass Knuckles",
+            "Impfinity",
+            "Chompzilla",
+            "Rustbolt",
+            "The Smash",
+            "Solar Flare",
+            "Z-Mech",
+            "Wall-Knight",
+            "Neptuna",
+            "Immorticia",
+            "Nightcap",
+            "Professor Brainstorm",
+            "Captain Combustible",
+            "Electric Boogaloo",
+            "Spudow",
+            "Super Brainz",
+            "Rose",
+            "Brain Freeze",
+            "Citron",
+            "Huge-Gigantacus",
+            "Beta-Carrotina"
+          ],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [
+                160, 138, 130, 126, 121, 117, 104, 104, 103, 100, 96, 93, 93, 92, 88, 84, 82, 78,
+                74, 72, 47, 45
+              ],
+              "backgroundColor": "#6366f1",
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "indexAxis": "y",
+          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      }
+    },
+    "classes": {
+      "plants": {
+        "type": "bar",
+        "data": {
+          "labels": ["Mega-Grow", "Smarty", "Guardian", "Solar", "Kabloom"],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [516, 448, 442, 411, 373],
+              "backgroundColor": ["#64A65B", "#A3A2A4", "#492F1C", "#D6D848", "#A03732"],
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "scales": { "y": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      },
+      "zombies": {
+        "type": "bar",
+        "data": {
+          "labels": ["Hearty", "Brainy", "Sneaky", "Crazy", "Beastly"],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [442, 439, 433, 415, 375],
+              "backgroundColor": ["#9B762C", "#91398D", "#3A3939", "#6331B9", "#4771A6"],
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "scales": { "y": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      },
+      "all": {
+        "type": "bar",
+        "data": {
+          "labels": [
+            "Mega-Grow",
+            "Smarty",
+            "Hearty",
+            "Guardian",
+            "Brainy",
+            "Sneaky",
+            "Crazy",
+            "Solar",
+            "Beastly",
+            "Kabloom"
+          ],
+          "datasets": [
+            {
+              "label": "Decks",
+              "data": [516, 448, 442, 442, 439, 433, 415, 411, 375, 373],
+              "backgroundColor": [
+                "#64A65B",
+                "#A3A2A4",
+                "#9B762C",
+                "#492F1C",
+                "#91398D",
+                "#3A3939",
+                "#6331B9",
+                "#D6D848",
+                "#4771A6",
+                "#A03732"
+              ],
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "scales": { "y": { "title": { "text": "Decks", "display": true } } },
+          "plugins": { "legend": { "display": false } }
+        }
+      },
+      "cardUsage": {
+        "type": "bar",
+        "data": {
+          "labels": [
+            "Hearty",
+            "Brainy",
+            "Solar",
+            "Mega-Grow",
+            "Guardian",
+            "Kabloom",
+            "Beastly",
+            "Sneaky",
+            "Crazy",
+            "Smarty"
+          ],
+          "datasets": [
+            {
+              "label": "Number of Cards",
+              "data": [
+                21.35972850678733, 21.312072892938495, 21.29683698296837, 21.069767441860463,
+                20.497737556561084, 19.55764075067024, 19.258666666666667, 19.018475750577366,
+                18.857831325301206, 17.455357142857142
+              ],
+              "backgroundColor": [
+                "#9B762C",
+                "#91398D",
+                "#D6D848",
+                "#64A65B",
+                "#492F1C",
+                "#A03732",
+                "#4771A6",
+                "#3A3939",
+                "#6331B9",
+                "#A3A2A4"
+              ],
+              "borderColor": "black",
+              "borderWidth": 1
+            }
+          ]
+        },
+        "options": {
+          "indexAxis": "y",
+          "scales": {
+            "x": { "title": { "text": "Average Number of Cards Used", "display": true } }
+          },
+          "plugins": { "legend": { "display": false } }
+        }
+      }
+    },
+    "rarity": {
+      "type": "bar",
+      "data": {
+        "labels": ["Uncommon", "Super-Rare", "Legendary", "Event", "Rare", "Common"],
+        "datasets": [
+          {
+            "label": "Number of Cards",
+            "data": [
+              9.5947834187238, 9.212389380530974, 6.006986492780624, 5.393106660456451,
+              5.255239869585468, 4.5374941779226825
+            ],
+            "backgroundColor": ["#959a9d", "#885cd5", "#ddcb25ff", "#e66d59", "#ea9c45", "#f5f5dc"],
+            "borderColor": "black",
+            "borderWidth": 1
+          }
+        ]
+      },
+      "options": {
+        "scales": {
+          "y": { "title": { "text": "Average Number of Cards in a Deck", "display": true } }
+        },
+        "plugins": { "legend": { "display": false } }
+      }
+    },
+    "curve": {
+      "type": "bar",
+      "data": {
+        "labels": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"],
+        "datasets": [
+          {
+            "label": "Number of Cards",
+            "data": [
+              0.6222636236609222, 11.534233814625058, 9.278528178854215, 8.026082906380998,
+              4.55705635770843, 2.76059618071728, 1.879832324173265, 0.6199347927340475,
+              0.43735444806707036, 0.08104331625523988, 0.15323707498835584, 0.04983698183511877
+            ],
+            "backgroundColor": "#6366f1",
+            "borderColor": "black",
+            "borderWidth": 1
+          }
+        ]
+      },
+      "options": {
+        "scales": {
+          "y": { "title": { "text": "Average Number of Cards in a Deck", "display": true } },
+          "x": { "title": { "text": "Card Cost", "display": true } }
+        },
+        "plugins": { "legend": { "display": false } }
+      }
+    },
+    "types": {
+      "type": "bar",
+      "data": {
+        "labels": ["Fighter", "Trick", "Environment"],
+        "datasets": [
+          {
+            "label": "Plants",
+            "data": [30.28219178082192, 8.099543378995433, 1.6182648401826485],
+            "backgroundColor": "#64A65B",
+            "borderColor": "black",
+            "borderWidth": 1
+          },
+          {
+            "label": "Zombies",
+            "data": [25.334600760456272, 12.05893536121673, 2.606463878326996],
+            "backgroundColor": "#91398D",
+            "borderColor": "black",
+            "borderWidth": 1
+          }
+        ]
+      },
+      "options": {
+        "scales": {
+          "y": { "title": { "text": "Average Number of Cards in a Deck", "display": true } },
+          "x": { "title": { "text": "Card Type", "display": true } }
+        },
+        "plugins": { "legend": { "position": "bottom" } }
+      }
+    }
+  },
+  "bestWorst": {
+    "best": [
+      { "card": "Bungee Plumber", "usage": 3.450602409638554 },
+      { "card": "Berry Blast", "usage": 3.2439678284182305 },
+      { "card": "Bonk Choy", "usage": 2.753875968992248 },
+      { "card": "Rolling Stone", "usage": 2.6018099547511313 },
+      { "card": "Forget-Me-Nuts", "usage": 2.271493212669683 },
+      { "card": "Cheese Cutter", "usage": 2.168 },
+      { "card": "Teleport", "usage": 2.1138952164009113 },
+      { "card": "Going Viral", "usage": 2.085972850678733 },
+      { "card": "Clique Peas", "usage": 1.7713178294573644 },
+      { "card": "Lil' Buddy", "usage": 1.7274939172749393 }
+    ],
+    "worst": [
+      { "card": "Smoosh-Shroom", "usage": 0.013392857142857142 },
+      { "card": "Imp", "usage": 0.011547344110854504 },
+      { "card": "Copter Commando", "usage": 0.009111617312072893 },
+      { "card": "Pair of Pears", "usage": 0.00804289544235925 },
+      { "card": "Vengeful Cyborg", "usage": 0.008 },
+      { "card": "Button Mushroom", "usage": 0.005361930294906166 },
+      { "card": "Small-Nut", "usage": 0.0022624434389140274 },
+      { "card": "Bellflower", "usage": 0 },
+      { "card": "Orchestra Conductor", "usage": 0 },
+      { "card": "Baseball Zombie", "usage": 0 }
+    ],
+    "classes": {
+      "Crazy": {
+        "best": [
+          { "card": "Bungee Plumber", "usage": 3.450602409638554 },
+          { "card": "Quickdraw Con Man", "usage": 1.5228915662650602 },
+          { "card": "Quasar Wizard", "usage": 1.3180722891566266 },
+          { "card": "Unlife of the Party", "usage": 0.672289156626506 },
+          { "card": "Binary Stars", "usage": 0.6578313253012048 },
+          { "card": "Mystery Egg", "usage": 0.5783132530120482 },
+          { "card": "Gizzard Lizard", "usage": 0.5469879518072289 },
+          { "card": "Aerobics Instructor", "usage": 0.5421686746987951 },
+          { "card": "Barrel of Deadbeards", "usage": 0.5373493975903615 },
+          { "card": "Conga Zombie", "usage": 0.4819277108433735 }
+        ],
+        "worst": [
+          { "card": "Disco Zombie", "usage": 0.1180722891566265 },
+          { "card": "Cosmic Dancer", "usage": 0.10602409638554217 },
+          { "card": "Cakesplosion", "usage": 0.10361445783132531 },
+          { "card": "Disco-Tron 3000", "usage": 0.09879518072289156 },
+          { "card": "Stupid Cupid", "usage": 0.06746987951807229 },
+          { "card": "Cuckoo Zombie", "usage": 0.05783132530120482 },
+          { "card": "Backup Dancer", "usage": 0.04819277108433735 },
+          { "card": "Foot Soldier Zombie", "usage": 0.04578313253012048 },
+          { "card": "Imp-Throwing Gargantuar", "usage": 0.043373493975903614 },
+          { "card": "Orchestra Conductor", "usage": 0 }
+        ]
+      },
+      "Kabloom": {
+        "best": [
+          { "card": "Berry Blast", "usage": 3.2439678284182305 },
+          { "card": "Transfiguration", "usage": 1.227882037533512 },
+          { "card": "Wild Berry", "usage": 1.0455764075067024 },
+          { "card": "Shroom for Two", "usage": 0.9919571045576407 },
+          { "card": "Sizzle", "usage": 0.9597855227882037 },
+          { "card": "Puff-Shroom", "usage": 0.8793565683646113 },
+          { "card": "Imitater", "usage": 0.8337801608579088 },
+          { "card": "Veloci-Radish Packmate", "usage": 0.7184986595174263 },
+          { "card": "Astro-Shroom", "usage": 0.7024128686327078 },
+          { "card": "Fireweed", "usage": 0.6568364611260054 }
+        ],
+        "worst": [
+          { "card": "Cherry Bomb", "usage": 0.08579088471849866 },
+          { "card": "Shelf Mushroom", "usage": 0.08310991957104558 },
+          { "card": "Sour Grapes", "usage": 0.07238605898123325 },
+          { "card": "Mushroom Ringleader", "usage": 0.06970509383378017 },
+          { "card": "Electric Blueberry", "usage": 0.058981233243967826 },
+          { "card": "Bluesberry", "usage": 0.05093833780160858 },
+          { "card": "Poison Mushroom", "usage": 0.045576407506702415 },
+          { "card": "Zapricot", "usage": 0.021447721179624665 },
+          { "card": "Pair of Pears", "usage": 0.00804289544235925 },
+          { "card": "Button Mushroom", "usage": 0.005361930294906166 }
+        ]
+      },
+      "Mega-Grow": {
+        "best": [
+          { "card": "Bonk Choy", "usage": 2.753875968992248 },
+          { "card": "Clique Peas", "usage": 1.7713178294573644 },
+          { "card": "Fertilize", "usage": 1.248062015503876 },
+          { "card": "Cabbage-Pult", "usage": 1.2209302325581395 },
+          { "card": "Espresso Fiesta", "usage": 1.2151162790697674 },
+          { "card": "Plant Food", "usage": 1.0348837209302326 },
+          { "card": "Flourish", "usage": 0.7965116279069767 },
+          { "card": "Split Pea", "usage": 0.7693798449612403 },
+          { "card": "Pea Patch", "usage": 0.7577519379844961 },
+          { "card": "Typical Beanstalk", "usage": 0.7441860465116279 }
+        ],
+        "worst": [
+          { "card": "The Red Plant-It", "usage": 0.10077519379844961 },
+          { "card": "Grape Power", "usage": 0.09883720930232558 },
+          { "card": "Repeater", "usage": 0.09302325581395349 },
+          { "card": "Plucky Clover", "usage": 0.0872093023255814 },
+          { "card": "Whipvine", "usage": 0.07751937984496124 },
+          { "card": "Peashooter", "usage": 0.06782945736434108 },
+          { "card": "Bamboozle", "usage": 0.06395348837209303 },
+          { "card": "Super-Phat Beets", "usage": 0.05426356589147287 },
+          { "card": "Skyshooter", "usage": 0.03682170542635659 },
+          { "card": "Cosmic Pea", "usage": 0.025193798449612403 }
+        ]
+      },
+      "Hearty": {
+        "best": [
+          { "card": "Rolling Stone", "usage": 2.6018099547511313 },
+          { "card": "Going Viral", "usage": 2.085972850678733 },
+          { "card": "Black Hole", "usage": 1.5271493212669682 },
+          { "card": "Flag Zombie", "usage": 1.1787330316742082 },
+          { "card": "Zombie Middle Manager", "usage": 1.1334841628959276 },
+          { "card": "Sumo Wrestler", "usage": 0.918552036199095 },
+          { "card": "Zombology Teacher", "usage": 0.8914027149321267 },
+          { "card": "Healthy Treat", "usage": 0.7895927601809954 },
+          { "card": "Arm Wrestler", "usage": 0.6221719457013575 },
+          { "card": "Leftovers", "usage": 0.5927601809954751 }
+        ],
+        "worst": [
+          { "card": "Chum Champion", "usage": 0.083710407239819 },
+          { "card": "Turkey Rider", "usage": 0.08144796380090498 },
+          { "card": "Trash Can Zombie", "usage": 0.06787330316742081 },
+          { "card": "Monster Mash", "usage": 0.058823529411764705 },
+          { "card": "Bonus Track Buckethead", "usage": 0.05656108597285068 },
+          { "card": "Conehead", "usage": 0.049773755656108594 },
+          { "card": "Knight of the Living Dead", "usage": 0.042986425339366516 },
+          { "card": "Screen Door Zombie", "usage": 0.038461538461538464 },
+          { "card": "Buckethead", "usage": 0.033936651583710405 },
+          { "card": "Baseball Zombie", "usage": 0 }
+        ]
+      },
+      "Guardian": {
+        "best": [
+          { "card": "Forget-Me-Nuts", "usage": 2.271493212669683 },
+          { "card": "Photosynthesizer", "usage": 1.1425339366515836 },
+          { "card": "Shamrocket", "usage": 1.0769230769230769 },
+          { "card": "Blockbuster", "usage": 0.9638009049773756 },
+          { "card": "Starch-Lord", "usage": 0.9524886877828054 },
+          { "card": "Gravitree", "usage": 0.8800904977375565 },
+          { "card": "Steel Magnolia", "usage": 0.8416289592760181 },
+          { "card": "Garlic", "usage": 0.7828054298642534 },
+          { "card": "Galacta-Cactus", "usage": 0.7013574660633484 },
+          { "card": "Sting Bean", "usage": 0.6470588235294118 }
+        ],
+        "worst": [
+          { "card": "Jugger-Nut", "usage": 0.08597285067873303 },
+          { "card": "Plantern", "usage": 0.08144796380090498 },
+          { "card": "Grizzly Pear", "usage": 0.06108597285067873 },
+          { "card": "Prickly Pear", "usage": 0.06108597285067873 },
+          { "card": "Smackadamia", "usage": 0.05203619909502263 },
+          { "card": "Health-Nut", "usage": 0.04072398190045249 },
+          { "card": "Cactus", "usage": 0.038461538461538464 },
+          { "card": "Pea-Nut", "usage": 0.038461538461538464 },
+          { "card": "Spineapple", "usage": 0.029411764705882353 },
+          { "card": "Small-Nut", "usage": 0.0022624434389140274 }
+        ]
+      },
+      "Beastly": {
+        "best": [
+          { "card": "Cheese Cutter", "usage": 2.168 },
+          { "card": "Alien Ooze", "usage": 1.288 },
+          { "card": "Extinction Event", "usage": 1.256 },
+          { "card": "Area 22", "usage": 1.2453333333333334 },
+          { "card": "Cyborg Zombie", "usage": 1.0613333333333332 },
+          { "card": "Nibble", "usage": 1.0453333333333332 },
+          { "card": "Dog Walker", "usage": 0.8453333333333334 },
+          { "card": "B-flat", "usage": 0.7226666666666667 },
+          { "card": "Synchronized Swimmer", "usage": 0.472 },
+          { "card": "Secret Agent", "usage": 0.464 }
+        ],
+        "worst": [
+          { "card": "Smashing Gargantuar", "usage": 0.10133333333333333 },
+          { "card": "Overstuffed Zombie", "usage": 0.088 },
+          { "card": "Surfer Zombie", "usage": 0.06933333333333333 },
+          { "card": "Killer Whale", "usage": 0.06933333333333333 },
+          { "card": "Kangaroo Rider", "usage": 0.032 },
+          { "card": "Dolphin Rider", "usage": 0.029333333333333333 },
+          { "card": "Haunting Ghost", "usage": 0.029333333333333333 },
+          { "card": "Squirrel Herder", "usage": 0.021333333333333333 },
+          { "card": "Skunk Punk", "usage": 0.018666666666666668 },
+          { "card": "Vengeful Cyborg", "usage": 0.008 }
+        ]
+      },
+      "Brainy": {
+        "best": [
+          { "card": "Teleport", "usage": 2.1138952164009113 },
+          { "card": "Rocket Science", "usage": 1.4851936218678816 },
+          { "card": "Teleportation Zombie", "usage": 1.3416856492027336 },
+          { "card": "Fun-Dead Raiser", "usage": 0.9567198177676538 },
+          { "card": "Mustache Waxer", "usage": 0.9384965831435079 },
+          { "card": "Cryo-Brain", "usage": 0.8701594533029613 },
+          { "card": "Beam Me Up", "usage": 0.765375854214123 },
+          { "card": "Lurch for Lunch", "usage": 0.7539863325740319 },
+          { "card": "Trickster", "usage": 0.7494305239179955 },
+          { "card": "Thinking Cap", "usage": 0.7061503416856492 }
+        ],
+        "worst": [
+          { "card": "Gargantuar Mime", "usage": 0.14123006833712984 },
+          { "card": "Wizard Gargantuar", "usage": 0.13895216400911162 },
+          { "card": "Cell Phone Zombie", "usage": 0.12300683371298406 },
+          { "card": "Kitchen Sink Zombie", "usage": 0.10478359908883828 },
+          { "card": "Regifting Zombie", "usage": 0.0979498861047836 },
+          { "card": "Portal Technician", "usage": 0.0683371298405467 },
+          { "card": "Drum Major", "usage": 0.03189066059225513 },
+          { "card": "Cardboard Robot Zombie", "usage": 0.029612756264236904 },
+          { "card": "Mountain Climber", "usage": 0.02733485193621868 },
+          { "card": "Copter Commando", "usage": 0.009111617312072893 }
+        ]
+      },
+      "Solar": {
+        "best": [
+          { "card": "Lil' Buddy", "usage": 1.7274939172749393 },
+          { "card": "Sun-Shroom", "usage": 1.5936739659367396 },
+          { "card": "Pepper M.D.", "usage": 1.3309002433090025 },
+          { "card": "Ketchup Mechanic", "usage": 1.2822384428223845 },
+          { "card": "Water Balloons", "usage": 1.194647201946472 },
+          { "card": "Power Flower", "usage": 0.927007299270073 },
+          { "card": "2nd-Best Taco of All Time", "usage": 0.7688564476885644 },
+          { "card": "Primal Sunflower", "usage": 0.7664233576642335 },
+          { "card": "Cob Cannon", "usage": 0.7299270072992701 },
+          { "card": "Kernel-Pult", "usage": 0.708029197080292 }
+        ],
+        "worst": [
+          { "card": "Sage Sage", "usage": 0.1070559610705596 },
+          { "card": "Venus Flytrap", "usage": 0.0948905109489051 },
+          { "card": "Three-Headed Chomper", "usage": 0.0948905109489051 },
+          { "card": "Cornucopia", "usage": 0.0827250608272506 },
+          { "card": "Chomper", "usage": 0.07785888077858881 },
+          { "card": "Haunted Pumpking", "usage": 0.07785888077858881 },
+          { "card": "Metal Petal Sunflower", "usage": 0.072992700729927 },
+          { "card": "Fume-Shroom", "usage": 0.0340632603406326 },
+          { "card": "Smashing Pumpkin", "usage": 0.0170316301703163 },
+          { "card": "Bellflower", "usage": 0 }
+        ]
+      },
+      "Smarty": {
+        "best": [
+          { "card": "Lima-Pleurodon", "usage": 1.4866071428571428 },
+          { "card": "Brainana", "usage": 1.1897321428571428 },
+          { "card": "Shrinking Violet", "usage": 0.7209821428571429 },
+          { "card": "Navy Bean", "usage": 0.6852678571428571 },
+          { "card": "Admiral Navy Bean", "usage": 0.6763392857142857 },
+          { "card": "Primal Peashooter", "usage": 0.671875 },
+          { "card": "Grave Mistake", "usage": 0.6629464285714286 },
+          { "card": "Bog of Enlightenment", "usage": 0.6629464285714286 },
+          { "card": "Rotobaga", "usage": 0.6049107142857143 },
+          { "card": "Dark Matter Dragonfruit", "usage": 0.5892857142857143 }
+        ],
+        "worst": [
+          { "card": "Sap-Fling", "usage": 0.08705357142857142 },
+          { "card": "Carrotillery", "usage": 0.08258928571428571 },
+          { "card": "Jolly Holly", "usage": 0.07366071428571429 },
+          { "card": "Snapdragon", "usage": 0.06919642857142858 },
+          { "card": "The Great Zucchini", "usage": 0.0625 },
+          { "card": "Weenie Beanie", "usage": 0.04017857142857143 },
+          { "card": "Cattail", "usage": 0.04017857142857143 },
+          { "card": "Vanilla", "usage": 0.03125 },
+          { "card": "Melon-Pult", "usage": 0.022321428571428572 },
+          { "card": "Smoosh-Shroom", "usage": 0.013392857142857142 }
+        ]
+      },
+      "Sneaky": {
+        "best": [
+          { "card": "Dr. Spacetime", "usage": 1.3648960739030023 },
+          { "card": "Laser Base Alpha", "usage": 1.1524249422632795 },
+          { "card": "Buried Treasure", "usage": 1.094688221709007 },
+          { "card": "Imposter", "usage": 0.9515011547344111 },
+          { "card": "Pogo Bouncer", "usage": 0.815242494226328 },
+          { "card": "Mini-Ninja", "usage": 0.789838337182448 },
+          { "card": "Cryo-Yeti", "usage": 0.7367205542725174 },
+          { "card": "Smoke Bomb", "usage": 0.7159353348729792 },
+          { "card": "Graveyard", "usage": 0.648960739030023 },
+          { "card": "Space Cowboy", "usage": 0.628175519630485 }
+        ],
+        "worst": [
+          { "card": "Zombot Stomp", "usage": 0.08083140877598152 },
+          { "card": "Space Pirate", "usage": 0.06466512702078522 },
+          { "card": "Zombie Chicken", "usage": 0.06235565819861432 },
+          { "card": "Zombot Aerostatic Gondola", "usage": 0.057736720554272515 },
+          { "card": "Zombie High Diver", "usage": 0.05542725173210162 },
+          { "card": "Blowgun Imp", "usage": 0.04849884526558892 },
+          { "card": "Walrus Rider", "usage": 0.04387990762124711 },
+          { "card": "Trapper Zombie", "usage": 0.04157043879907621 },
+          { "card": "Barrel Roller Zombie", "usage": 0.03233256351039261 },
+          { "card": "Imp", "usage": 0.011547344110854504 }
+        ]
+      }
+    }
+  }
+}

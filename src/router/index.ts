@@ -227,6 +227,18 @@ const router = createRouter({
       },
     },
     {
+      name: 'DataSummaryCompare',
+      path: '/datasummary/:year(2\\d{3})/compare/:to(2\\d{3})',
+      component: () => import('@/pages/DataSummaryCompare.vue'),
+      props: true,
+      beforeEnter: (to) => {
+        document.title = `Data Summary ${to.params.year} to ${to.params.to} • Sprout`
+      },
+      meta: {
+        title: 'Data Summary Compare • Sprout',
+      },
+    },
+    {
       name: 'DataSummary',
       path: '/datasummary/:year(2\\d{3})',
       component: () => import('@/pages/DataSummary.vue'),

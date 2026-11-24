@@ -196,7 +196,12 @@ export type DeckGraphCollection = {
 
 export type Graph = {
   type: 'doughnut' | 'bar'
-  data: object
+  data: object & {
+    labels: string[]
+    datasets: {
+      data: number[]
+    }[]
+  }
   options: object
 }
 

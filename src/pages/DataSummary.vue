@@ -18,12 +18,38 @@
       </p>
       <p v-else>
         Welcome to another data summary of Sprout. As a reminder, this summary includes all public
-        and private completed (40-card) decks that were updated this past year. You can view the
-        previous data summary for comparisons
-        <RouterLink :to="{ name: 'DataSummary', params: { year: Number(year) - 1 } }"
-          >here</RouterLink
-        >.
+        and private completed (40-card) decks that were updated this past year.
       </p>
+      <h2>Other Data Summaries</h2>
+      <InputGroup>
+        <Select
+          v-model="otherYear"
+          :options="otherYears"
+          placeholder="Select Year"
+          aria-label="Select Year"
+        />
+        <Button asChild v-slot="slotProps">
+          <RouterLink
+            :class="slotProps.class"
+            :disabled="otherYear === ''"
+            :to="{ name: 'DataSummary', params: { year: otherYear } }"
+          >
+            <Eye />
+            Visit
+          </RouterLink>
+        </Button>
+        <Button asChild severity="secondary" v-slot="slotProps">
+          <RouterLink
+            :class="slotProps.class"
+            :disabled="otherYear === ''"
+            :to="{ name: 'DataSummaryCompare', params: { year, to: otherYear } }"
+          >
+            <Repeat />
+            Compare
+          </RouterLink>
+        </Button>
+      </InputGroup>
+
       <h2><CircleUser />Hero Usage</h2>
       <h3>Plants</h3>
       <Chart
@@ -94,41 +120,29 @@
         >Card usage is controlled by the possible decks the card can be played in. Thus, the number
         below the card is the average number of these cards in a deck that can play it.</small
       >
-      <h3>Most Used Cards</h3>
-      <CardUsageList :list="data.bestWorst.best" start-count="low" />
-      <h3>Least Used Cards</h3>
-      <CardUsageList :list="data.bestWorst.worst" start-count="high" />
-      <h3>By Class</h3>
-      <BestWorstTabs :data="data.bestWorst.classes" />
+      <BestWorstTabs :data="{ All: data.bestWorst, ...data.bestWorst.classes }" />
     </template>
-    <div v-if="availableYears.length && !isLoading">
-      <h2>All Data Summaries</h2>
-      <ul>
-        <li v-for="year in availableYears" :key="year">
-          <RouterLink :to="{ name: 'DataSummary', params: { year } }">{{ year }}</RouterLink>
-        </li>
-      </ul>
-    </div>
   </main>
   <TheFooter />
 </template>
 
 <script lang="ts" setup>
-import { onMounted, watch, ref } from 'vue'
-import { Message, Skeleton } from 'primevue'
+import { computed, onMounted, watch, ref } from 'vue'
+import { Button, InputGroup, Message, Skeleton, Select } from 'primevue'
 import Chart from 'primevue/chart'
 import {
   AlignEndHorizontal,
   BarChart2,
   BarChart3,
   CircleUser,
+  Eye,
+  Repeat,
   Shapes,
   ShieldBan,
   ShieldQuestion,
   Star,
 } from '@lucide/vue'
 import TheFooter from '@/components/TheFooter.vue'
-import CardUsageList from '@/components/datasummary/CardUsageList.vue'
 import BestWorstTabs from '@/components/datasummary/BestWorstTabs.vue'
 import CardModal from '@/components/CardModal.vue'
 import type { DataSummary } from '@/lib/types'
@@ -143,12 +157,16 @@ onMounted(loadYearStats)
 
 watch(() => props.year, loadYearStats)
 
+const otherYear = ref<string>('')
+const otherYears = computed(() => availableYears.value.filter((year) => year !== props.year))
+
 async function loadYearStats() {
   isLoading.value = true
   isLoadError.value = false
   try {
     const modules = import.meta.glob('@/assets/datasummary/*.json')
     availableYears.value = Object.keys(modules).map((path) => path.match(/(\d{4}).json$/)![1])
+    otherYear.value = availableYears.value.find((otherYear) => props.year != otherYear)!
 
     const module = (await modules[`/src/assets/datasummary/${props.year}.json`]()) as {
       default: DataSummary
@@ -193,12 +211,12 @@ h3 {
   margin-bottom: 0;
 }
 
-a {
+a:not(.p-button) {
   color: var(--p-primary-color);
   transition: var(--p-transition-duration);
   text-decoration: none;
 }
-a:hover {
+a:not(.p-button):hover {
   color: var(--p-primary-hover-color);
 }
 p {
@@ -210,6 +228,12 @@ small {
   display: block;
   max-width: 70ch;
   margin: 0 auto;
+}
+
+.p-inputgroup {
+  margin: 0 auto;
+  margin-top: var(--block-space);
+  max-width: 350px;
 }
 
 .title-skeleton {

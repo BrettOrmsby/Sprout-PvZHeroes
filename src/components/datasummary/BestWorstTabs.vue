@@ -1,5 +1,5 @@
 <template>
-  <Tabs ref="tabview1" :value="'Guardian'" scrollable>
+  <Tabs value="All" scrollable>
     <TabList>
       <Tab
         v-for="className in sortedClasses"
@@ -9,6 +9,7 @@
         class="class-container"
       >
         <img
+          v-if="className != 'All'"
           class="class"
           :src="
             'https://res.cloudinary.com/datxpws7h/image/upload/v1776647713/images/classes/' +
@@ -38,6 +39,7 @@ import type { BestAndWorst } from '@/lib/types'
 
 defineProps<{ data: Record<string, BestAndWorst> }>()
 const sortedClasses = [
+  'All',
   'Guardian',
   'Kabloom',
   'Mega-Grow',

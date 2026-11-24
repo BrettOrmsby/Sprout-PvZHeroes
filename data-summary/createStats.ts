@@ -3,6 +3,9 @@ import decks from './decks.json' with { type: 'json' }
 import type { Deck } from '../src/lib/types.ts'
 import { cardMap, getCard, getHero, isPlant } from './utils.ts'
 
+const YEAR = (new Date()).getFullYear().toString();
+decks.map(deck => deck.list = JSON.parse(deck.list));
+
 // Note: I don't handle edge-cases where one hero is not even in the dataset.
 export type Stats = {
   completedDecks: number
@@ -60,7 +63,7 @@ function countBasics(stats: Stats) {
   }
   for (const deck of decks as Deck[]) {
     if (!deck.is_complete) continue
-    // TODO: on future years will need to look to see if data was updated the past year
+    if (!deck.last_updated.startsWith(YEAR)) continue;
     stats.completedDecks += 1
     stats.sparks += deck.sparks
 

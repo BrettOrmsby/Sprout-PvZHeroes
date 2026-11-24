@@ -20,9 +20,9 @@
       >.</Message
     > -->
     <Message style="margin: 0 auto; margin-top: var(--inline-space); width: fit-content"
-      >Play the new daily word game
-      <RouterLink to="/games/spyris" style="color: inherit; text-decoration: underline"
-        >Spyris</RouterLink
+      >Check out the new <strong>2026&nbsp;</strong>
+      <RouterLink to="/datasummary/2026" style="color: inherit; text-decoration: underline"
+        >Data Summary</RouterLink
       >!</Message
     >
 
