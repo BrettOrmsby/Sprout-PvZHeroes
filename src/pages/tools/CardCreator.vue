@@ -23,7 +23,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Divider } from 'primevue'
+import { Divider } from 'openvue'
 import { PencilRuler } from '@lucide/vue'
 import TheFooter from '@/components/TheFooter.vue'
 import FullCardRender from '@/components/FullCardRender.vue'

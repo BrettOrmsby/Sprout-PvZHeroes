@@ -40,7 +40,7 @@
 
 <script lang="ts" setup>
 import { computed, onMounted, onUnmounted } from 'vue'
-import { Select, MultiSelect } from 'primevue'
+import { Select, MultiSelect } from 'openvue'
 import { useUserSettingsStore } from '@/store/userSettings'
 const userSettings = useUserSettingsStore()
 const cardViewOptions = [

@@ -189,7 +189,7 @@ import {
   type FileUploadSelectEvent,
   type SelectChangeEvent,
   type ColorPickerChangeEvent,
-} from 'primevue'
+} from 'openvue'
 import { Download } from '@lucide/vue'
 import { toBlob } from 'html-to-image'
 import FileSaver from 'file-saver'

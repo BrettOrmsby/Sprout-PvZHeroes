@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@lucide/vue": "^1.0.0-rc.0",
-    "@primeuix/themes": "^2.0.3",
+    "@openvue/themes": "1.2.0",
     "@supabase/supabase-js": "^2.44.3",
     "@vueuse/core": "^14.2.1",
     "chart.js": "^4.4.3",
@@ -21,7 +21,7 @@
     "file-saver": "^2.0.5",
     "html-to-image": "1.11.11",
     "pinia": "^2.3.0",
-    "primevue": "^4.2.4",
+    "openvue": "1.2.0",
     "sanitize-html": "^2.17.0",
     "vue": "^3.5.13",
     "vue-router": "^4.4.0"

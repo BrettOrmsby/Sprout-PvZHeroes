@@ -64,7 +64,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Button, InputGroupAddon, InputGroup, InputText, InputNumber, Select } from 'primevue'
+import { Button, InputGroupAddon, InputGroup, InputText, InputNumber, Select } from 'openvue'
 import { Minus, Plus } from '@lucide/vue'
 const props = defineProps<{
   name: string

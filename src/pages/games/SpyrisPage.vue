@@ -42,7 +42,7 @@
 
 <script lang="ts" setup>
 import { computed, onMounted, watch } from 'vue'
-import { Button } from 'primevue'
+import { Button } from 'openvue'
 import { HatGlasses } from '@lucide/vue'
 import GameCardRender from '@/components/spyris/GameCardRender.vue'
 import GuessSymbolModal from '@/components/spyris/GuessSymbolModal.vue'

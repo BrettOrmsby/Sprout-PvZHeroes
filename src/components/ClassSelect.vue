@@ -33,7 +33,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Select } from 'primevue'
+import { Select } from 'openvue'
 import { computed } from 'vue'
 
 const chosenClass = defineModel<string>({ required: true })

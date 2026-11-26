@@ -106,7 +106,7 @@ import {
   InputText,
   InputNumber,
   Select,
-} from 'primevue'
+} from 'openvue'
 import { Search, X } from '@lucide/vue'
 import HeroSelect from '@/components/HeroSelect.vue'
 import ClassSelect from '@/components/ClassSelect.vue'

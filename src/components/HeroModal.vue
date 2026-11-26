@@ -37,7 +37,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Dialog } from 'primevue'
+import { Dialog } from 'openvue'
 import getCard from '@/lib/getCard'
 import { useStatesStore } from '@/store/states'
 import heroData from '@/content/heroes.json'

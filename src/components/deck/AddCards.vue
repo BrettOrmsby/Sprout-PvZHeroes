@@ -48,7 +48,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Tab, TabList, TabPanel, TabPanels, Tabs } from 'primevue'
+import { Tab, TabList, TabPanel, TabPanels, Tabs } from 'openvue'
 import CardContainer from '@/components/CardContainer.vue'
 import PVZCardWithMenu from './PVZCardWithMenu.vue'
 import getHero from '@/lib/getHero'

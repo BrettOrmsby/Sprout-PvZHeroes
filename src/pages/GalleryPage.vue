@@ -90,7 +90,7 @@
 
 <script lang="ts" setup>
 import { ref } from 'vue'
-import { Avatar, Button, Dialog, ScrollTop, Toolbar } from 'primevue'
+import { Avatar, Button, Dialog, ScrollTop, Toolbar } from 'openvue'
 import { Highlighter } from '@lucide/vue'
 import PVZCard from '@/components/PVZCard.vue'
 import CardContainer from '@/components/CardContainer.vue'

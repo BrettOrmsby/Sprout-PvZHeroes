@@ -31,7 +31,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Select } from 'primevue'
+import { Select } from 'openvue'
 const value = defineModel<string>({ required: true })
 defineProps<{
   placeholder: string

@@ -52,7 +52,7 @@
 
 <script lang="ts" setup>
 import { ref } from 'vue'
-import { Button, InputNumber, Message, Select } from 'primevue'
+import { Button, InputNumber, Message, Select } from 'openvue'
 import { Download } from '@lucide/vue'
 import { toBlob } from 'html-to-image'
 import FileSaver from 'file-saver'

@@ -472,7 +472,7 @@ import {
   Sun,
   Text,
 } from '@lucide/vue'
-import { Button, Column, DataTable, Divider, ScrollTop } from 'primevue'
+import { Button, Column, DataTable, Divider, ScrollTop } from 'openvue'
 import NotePanel from '@/components/NotePanel.vue'
 
 const categories = {

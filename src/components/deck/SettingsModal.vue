@@ -67,7 +67,7 @@
 <script lang="ts" setup>
 import { reactive, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
-import { Button, Dialog, InputText, Select, Textarea, useConfirm } from 'primevue'
+import { Button, Dialog, InputText, Select, Textarea, useConfirm } from 'openvue'
 import CardListTextArea from '@/components/CardListTextArea.vue'
 import useSupabase from '@/composables/UseSupabase'
 import throwError from '@/lib/throwError'

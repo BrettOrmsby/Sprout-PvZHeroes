@@ -31,7 +31,7 @@
 
 <script lang="ts" setup>
 import { onMounted, watch } from 'vue'
-import { Button, InputText, Message, ToggleSwitch } from 'primevue'
+import { Button, InputText, Message, ToggleSwitch } from 'openvue'
 import generateQuery from '@/lib/parse-query/generateQuery'
 import doesMatchQuery from '@/lib/matchQuery'
 import { getAllCardsIterator } from '@/lib/getCard'

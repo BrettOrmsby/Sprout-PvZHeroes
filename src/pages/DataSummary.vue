@@ -128,8 +128,8 @@
 
 <script lang="ts" setup>
 import { computed, onMounted, watch, ref } from 'vue'
-import { Button, InputGroup, Message, Skeleton, Select } from 'primevue'
-import Chart from 'primevue/chart'
+import { Button, InputGroup, Message, Skeleton, Select } from 'openvue'
+import Chart from 'openvue/chart'
 import {
   AlignEndHorizontal,
   BarChart2,

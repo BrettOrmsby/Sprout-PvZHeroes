@@ -60,7 +60,7 @@
 
 <script lang="ts" setup>
 import { computed, ref, watch } from 'vue'
-import { Button, Checkbox, Dialog, Select } from 'primevue'
+import { Button, Checkbox, Dialog, Select } from 'openvue'
 import CardModal from '@/components/CardModal.vue'
 import CardContainer from '@/components/CardContainer.vue'
 import PVZCard from '@/components/PVZCard.vue'

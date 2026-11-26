@@ -23,7 +23,7 @@
 <script lang="ts" setup>
 // Note: this does not re-update if the modelValue changes from the parent
 import { computed, ref, watch } from 'vue'
-import { Textarea } from 'primevue'
+import { Textarea } from 'openvue'
 import getCard, { getAllCardsIterator } from '@/lib/getCard'
 import getHero from '@/lib/getHero'
 

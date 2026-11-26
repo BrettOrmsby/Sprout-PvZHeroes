@@ -27,7 +27,7 @@
 
 <script lang="ts" setup>
 import { computed, ref } from 'vue'
-import { Dialog, Button, InputText } from 'primevue'
+import { Dialog, Button, InputText } from 'openvue'
 import { useSpyrisStore } from '@/store/games/spyris'
 
 const spyris = useSpyrisStore()

@@ -22,7 +22,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Divider } from 'primevue'
+import { Divider } from 'openvue'
 import DeckHeader from '@/components/deck/DeckHeader.vue'
 import SideBarLayout from '@/components/SideBarLayout.vue'
 import TheDeck from '@/components/deck/TheDeck.vue'

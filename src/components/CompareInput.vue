@@ -49,7 +49,7 @@ import {
   Button,
   InputGroup,
   InputText,
-} from 'primevue'
+} from 'openvue'
 import throwError from '@/lib/throwError'
 import getHero from '@/lib/getHero'
 import useSupabase from '@/composables/UseSupabase'

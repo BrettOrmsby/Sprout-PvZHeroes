@@ -37,7 +37,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Button, Dialog } from 'primevue'
+import { Button, Dialog } from 'openvue'
 import { useSpyrisStore } from '@/store/games/spyris'
 
 const spyris = useSpyrisStore()

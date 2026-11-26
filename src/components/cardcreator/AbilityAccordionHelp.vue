@@ -41,7 +41,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Accordion, AccordionPanel, AccordionHeader, AccordionContent } from 'primevue'
+import { Accordion, AccordionPanel, AccordionHeader, AccordionContent } from 'openvue'
 const abilityImages = [
   'anti-hero',
   'deadly',

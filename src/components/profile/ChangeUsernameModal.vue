@@ -21,7 +21,7 @@
 <script lang="ts" setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { Button, Dialog, InputGroup, InputText } from 'primevue'
+import { Button, Dialog, InputGroup, InputText } from 'openvue'
 import throwError from '@/lib/throwError'
 import { useUserStore } from '@/store/user'
 

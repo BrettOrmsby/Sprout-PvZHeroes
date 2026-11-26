@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, watch } from 'vue'
 import { RouterView } from 'vue-router'
-import { ConfirmDialog, ProgressBar, Toast } from 'primevue'
+import { ConfirmDialog, ProgressBar, Toast } from 'openvue'
 import TheHeader from '@/components/TheHeader.vue'
 import useAuthUser from '@/composables/UseAuthUser'
 import { useHeartStore } from '@/store/hearts'

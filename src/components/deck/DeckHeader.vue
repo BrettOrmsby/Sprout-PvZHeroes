@@ -91,7 +91,7 @@
 import { computed, onUnmounted, ref } from 'vue'
 import dayjs from 'dayjs'
 import relativeTime from 'dayjs/plugin/relativeTime'
-import { Avatar, Button, Tag } from 'primevue'
+import { Avatar, Button, Tag } from 'openvue'
 import { Heart } from '@lucide/vue'
 import SettingsModal from '@/components/deck/SettingsModal.vue'
 import getHero from '@/lib/getHero'

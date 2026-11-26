@@ -39,7 +39,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Card, Badge } from 'primevue'
+import { Card, Badge } from 'openvue'
 import getHero from '@/lib/getHero'
 import { useStatesStore } from '@/store/states'
 

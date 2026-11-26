@@ -44,7 +44,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Dialog } from 'primevue'
+import { Dialog } from 'openvue'
 import SetPill from './SetPill.vue'
 import ReplaceCardText from '@/components/ReplaceCardText.vue'
 import CardClassImage from './CardClassImage.vue'

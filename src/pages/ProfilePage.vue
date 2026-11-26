@@ -74,7 +74,7 @@
 import { computed, ref } from 'vue'
 import { onBeforeRouteUpdate, useRouter } from 'vue-router'
 import { CircleUser, Plus, Settings, UserPen } from '@lucide/vue'
-import { Avatar, Button, Message, Skeleton } from 'primevue'
+import { Avatar, Button, Message, Skeleton } from 'openvue'
 import DeckCard from '@/components/DeckCard.vue'
 import TheFooter from '@/components/TheFooter.vue'
 import ChangeHeroModal from '@/components/profile/ChangeHeroModal.vue'

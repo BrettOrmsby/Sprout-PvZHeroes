@@ -45,7 +45,7 @@ import {
   Sun,
   Text,
 } from '@lucide/vue'
-import { Button } from 'primevue'
+import { Button } from 'openvue'
 import QueryBuilderInput from '@/components/searchadvanced/QueryBuilderInput.vue'
 import TheFooter from '@/components/TheFooter.vue'
 import { getAllCardsIterator } from '@/lib/getCard'

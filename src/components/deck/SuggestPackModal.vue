@@ -39,7 +39,7 @@
 
 <script lang="ts" setup>
 import { ref, watchEffect } from 'vue'
-import { Dialog, Panel } from 'primevue'
+import { Dialog, Panel } from 'openvue'
 import { getAllCardsIterator } from '@/lib/getCard'
 import calculateSparkCost, { calculateSparkScraps } from '@/lib/calculateSparkCost'
 import { useStatesStore } from '@/store/states'

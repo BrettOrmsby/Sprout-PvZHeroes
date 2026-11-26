@@ -8,7 +8,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Panel } from 'primevue'
+import { Panel } from 'openvue'
 import { CircleX, Info, Lightbulb, TriangleAlert } from '@lucide/vue'
 
 defineProps<{ type: 'tip' | 'note' | 'warning' | 'error' }>()

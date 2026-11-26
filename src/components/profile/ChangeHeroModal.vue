@@ -15,7 +15,7 @@
 
 <script lang="ts" setup>
 import { ref } from 'vue'
-import { Button, Dialog, InputGroup } from 'primevue'
+import { Button, Dialog, InputGroup } from 'openvue'
 import HeroSelect from '@/components/HeroSelect.vue'
 import throwError from '@/lib/throwError'
 import { useUserStore } from '@/store/user'

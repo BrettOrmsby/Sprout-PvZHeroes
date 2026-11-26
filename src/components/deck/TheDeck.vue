@@ -40,7 +40,7 @@
 <script lang="ts" setup>
 import { computed } from 'vue'
 import { onBeforeRouteUpdate, useRouter } from 'vue-router'
-import { Message } from 'primevue'
+import { Message } from 'openvue'
 import CardContainer from '@/components/CardContainer.vue'
 import PVZCardWithMenu from '@/components/deck/PVZCardWithMenu.vue'
 import PVZCard from '@/components/PVZCard.vue'

@@ -40,8 +40,8 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { Button, Dialog, Menubar, Popover } from 'primevue'
-import type { MenuItem, MenuItemCommandEvent } from 'primevue/menuitem'
+import { Button, Dialog, Menubar, Popover } from 'openvue'
+import type { MenuItem, MenuItemCommandEvent } from 'openvue/menuitem'
 import {
   ChevronDown,
   CircleEllipsis,
@@ -58,7 +58,7 @@ import useAuthUser from '@/composables/UseAuthUser'
 import useSupabase from '@/composables/UseSupabase'
 import throwError from '@/lib/throwError'
 import { useDeckStore } from '@/store/deck'
-import { useToast } from 'primevue/usetoast'
+import { useToast } from 'openvue/usetoast'
 import { useStatesStore } from '@/store/states'
 import type { Deck } from '@/lib/types'
 

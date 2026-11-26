@@ -52,7 +52,7 @@
 <script lang="ts" setup>
 import { reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { Button, InputText, Select, Textarea } from 'primevue'
+import { Button, InputText, Select, Textarea } from 'openvue'
 import CardListTextArea from '@/components/CardListTextArea.vue'
 import HeroSelect from '@/components/HeroSelect.vue'
 import TheFooter from '@/components/TheFooter.vue'

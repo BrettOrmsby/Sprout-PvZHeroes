@@ -4,7 +4,7 @@
 
 <script lang="ts" setup>
 import { computed, onMounted, ref } from 'vue'
-import Chart from 'primevue/chart'
+import Chart from 'openvue/chart'
 import getCard from '@/lib/getCard'
 import getHero from '@/lib/getHero'
 import { useDeckStore } from '@/store/deck'

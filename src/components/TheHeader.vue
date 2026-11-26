@@ -48,7 +48,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Menubar, OverlayBadge } from 'primevue'
+import { Menubar, OverlayBadge } from 'openvue'
 import {
   BarChart3,
   CircleEllipsis,

@@ -57,7 +57,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Button, Message, Skeleton } from 'primevue'
+import { Button, Message, Skeleton } from 'openvue'
 import { Sprout } from '@lucide/vue'
 import useAuthUser from '@/composables/UseAuthUser'
 import DeckCard from '@/components/DeckCard.vue'

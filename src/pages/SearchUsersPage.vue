@@ -77,7 +77,7 @@ import {
   Paginator,
   Skeleton,
   type PageState,
-} from 'primevue'
+} from 'openvue'
 import { Search } from '@lucide/vue'
 import TheFooter from '@/components/TheFooter.vue'
 import useSupabase from '@/composables/UseSupabase'

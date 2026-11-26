@@ -27,7 +27,7 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue'
 import { Eye, Grid2x2Check, Grid2x2X, Minus, Plus } from '@lucide/vue'
-import { Menu } from 'primevue'
+import { Menu } from 'openvue'
 import PVZCard from '@/components/PVZCard.vue'
 import { useDeckStore } from '@/store/deck'
 import { useStatesStore } from '@/store/states'

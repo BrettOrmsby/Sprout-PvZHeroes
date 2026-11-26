@@ -82,7 +82,7 @@ import {
   AccordionContent,
   DataTable,
   Column,
-} from 'primevue'
+} from 'openvue'
 import { ShieldQuestion } from '@lucide/vue'
 import TheFooter from '@/components/TheFooter.vue'
 

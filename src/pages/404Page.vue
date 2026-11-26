@@ -11,7 +11,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Button } from 'primevue'
+import { Button } from 'openvue'
 import getCard from '@/lib/getCard'
 
 const janitor = getCard('Celestial Custodian')

@@ -123,7 +123,7 @@
 
 <script lang="ts" setup>
 import { onMounted, watch, ref } from 'vue'
-import { Message, Skeleton } from 'primevue'
+import { Message, Skeleton } from 'openvue'
 import {
   AlignEndHorizontal,
   BarChart2,

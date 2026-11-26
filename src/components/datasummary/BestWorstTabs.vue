@@ -33,7 +33,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Tab, TabList, TabPanel, TabPanels, Tabs } from 'primevue'
+import { Tab, TabList, TabPanel, TabPanels, Tabs } from 'openvue'
 import CardUsageList from '@/components/datasummary/CardUsageList.vue'
 import type { BestAndWorst } from '@/lib/types'
 

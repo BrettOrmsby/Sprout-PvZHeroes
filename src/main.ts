@@ -2,12 +2,12 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import App from './App.vue'
 import router from './router'
-import PrimeVue from 'primevue/config'
-import ToastService from 'primevue/toastservice'
-import ConfirmationService from 'primevue/confirmationservice'
-import Tooltip from 'primevue/tooltip'
-import Aura from '@primeuix/themes/aura'
-import { definePreset } from '@primeuix/themes'
+import PrimeVue from 'openvue/config'
+import ToastService from 'openvue/toastservice'
+import ConfirmationService from 'openvue/confirmationservice'
+import Tooltip from 'openvue/tooltip'
+import Aura from '@openvue/themes/aura'
+import { definePreset } from '@openvue/themes'
 
 /*
 TODO:

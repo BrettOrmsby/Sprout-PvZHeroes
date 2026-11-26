@@ -25,7 +25,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Select } from 'primevue'
+import { Select } from 'openvue'
 import getHero from '@/lib/getHero'
 import heroData from '@/content/heroes.json'
 

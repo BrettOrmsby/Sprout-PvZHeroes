@@ -16,7 +16,7 @@
 </template>
 
 <script lang="ts" setup>
-import { Button } from 'primevue'
+import { Button } from 'openvue'
 import { useSpyrisStore } from '@/store/games/spyris'
 
 const keyboardButtons = [

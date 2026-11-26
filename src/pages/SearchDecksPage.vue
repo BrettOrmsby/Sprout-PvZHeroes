@@ -109,7 +109,7 @@ import {
   RadioButton,
   Skeleton,
   Select,
-} from 'primevue'
+} from 'openvue'
 import { ArrowUpNarrowWide, ListFilter, Search } from '@lucide/vue'
 import DeckCard from '@/components/DeckCard.vue'
 import FilterModal from '@/components/searchdecks/FilterModal.vue'

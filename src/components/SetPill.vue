@@ -4,7 +4,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Badge } from 'primevue'
+import { Badge } from 'openvue'
 import { type Card } from '@/lib/types'
 const props = defineProps<{ card: Card }>()
 

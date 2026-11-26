@@ -22,7 +22,7 @@
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { Badge } from 'primevue'
+import { Badge } from 'openvue'
 import getCard from '@/lib/getCard'
 import { useDeckStore } from '@/store/deck'
 
