@@ -33,7 +33,10 @@
         },
         "options": {
           "indexAxis": "y",
-          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "scales": {
+            "x": { "title": { "text": "Decks", "display": true } },
+            "y": { "grid": { "display": false } }
+          },
           "plugins": { "legend": { "display": false } }
         }
       },
@@ -65,7 +68,10 @@
         },
         "options": {
           "indexAxis": "y",
-          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "scales": {
+            "x": { "title": { "text": "Decks", "display": true } },
+            "y": { "grid": { "display": false } }
+          },
           "plugins": { "legend": { "display": false } }
         }
       },
@@ -111,7 +117,10 @@
         },
         "options": {
           "indexAxis": "y",
-          "scales": { "x": { "title": { "text": "Decks", "display": true } } },
+          "scales": {
+            "x": { "title": { "text": "Decks", "display": true } },
+            "y": { "grid": { "display": false } }
+          },
           "plugins": { "legend": { "display": false } }
         }
       }
@@ -239,7 +248,8 @@
         "options": {
           "indexAxis": "y",
           "scales": {
-            "x": { "title": { "text": "Average Number of Cards Used", "display": true } }
+            "x": { "title": { "text": "Average Number of Cards Used", "display": true } },
+            "y": { "grid": { "display": false } }
           },
           "plugins": { "legend": { "display": false } }
         }

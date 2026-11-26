@@ -86,9 +86,13 @@ function createHeroes(stats: Stats, graphs: DeckGraphCollection) {
         title: {
           text: 'Decks',
           display: true,
-          //color: graphColours.value.muted,
         },
       },
+      y: {
+        grid: {
+          display: false
+        }
+      }
     },
     plugins: {
       legend: {
@@ -275,9 +279,13 @@ function createClasses(stats: Stats, graphs: DeckGraphCollection) {
         title: {
           text: 'Average Number of Cards Used',
           display: true,
-          //color: graphColours.value.muted,
-        },
+        }
       },
+      y: {
+        grid: {
+          display: false
+        }
+      }
     },
     plugins: {
       legend: {
