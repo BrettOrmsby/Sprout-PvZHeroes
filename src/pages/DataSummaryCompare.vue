@@ -77,22 +77,6 @@
         />
       </div>
 
-      <h2><ShieldBan />Average Rarities Used</h2>
-      <div class="year-compare-container">
-        <StatSummary
-          type="rarity"
-          :values="fromData.graphs.rarity.data.datasets[0].data"
-          :titles="fromData.graphs.rarity.data.labels"
-          :year="year"
-        />
-        <StatSummary
-          type="rarity"
-          :values="toData.graphs.rarity.data.datasets[0].data"
-          :titles="toData.graphs.rarity.data.labels"
-          :year="to"
-        />
-      </div>
-
       <h2><BarChart2 />Average Deck Cost Curve</h2>
       <div class="year-compare-container">
         <StatSummary
